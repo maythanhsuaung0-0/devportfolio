@@ -13,7 +13,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Use Node.js 22.12 or later. Edit `src/app/page.js` to update the homepage.
+Use Node.js 24 (as required by the package manifest). Edit `src/app/page.js` to update the homepage.
 
 ## Configure Sanity portfolio data
 
@@ -39,17 +39,20 @@ production app; Studio's project ID and dataset are included at build time.
 
 The Studio is embedded at `/studio`, including its nested editor routes. It uses
 one document with ID `portfolio`. Array order in Studio controls display order.
-The homepage is a single document with projects, biography, skills, experience,
-education, and contact details. Its navigation jumps to sections on the same page.
-Projects are one flat list in Studio and the frontend. They appear in a colored grid; selecting one expands it into a focused view
-with its full description, tools, links, and uploaded project photos. In Studio,
-each project accepts multiple labeled `http` or `https` links and multiple images
-with optional captions. Add alt text to describe each image for screen readers.
-Project images share a viewport-sized grid so multiple uploads remain visible together.
-Close the view or press Escape to return.
-Browsers with View Transition support animate the card between the two views.
-The old `/about` URL redirects to the About section; `/blogs` and known blog article
-URLs redirect to the homepage. `/resume` opens the resume file.
+The homepage uses the existing portfolio document for its projects, biography,
+skills, experience, education, and resume. Use the navigation, arrow buttons,
+progress slider, keyboard, or scroll to move between the four scenes. Additional
+biography, skills, experience, and education remain available below the scenes.
+Reduced-motion preferences are supported.
+
+Projects open as full-page case studies with the existing descriptions, links,
+project photos, and technology lists. If a published project has no slug, its
+existing Sanity array key provides a stable fallback URL. Existing `experiment-N`
+links remain usable for projects without a slug. Add a slug in Studio for a
+custom URL. The delivery uses the project's real tools; when no tools are set,
+it does not invent any. The old `/about` URL redirects to the About section;
+`/blogs` and known blog article URLs redirect to the homepage. `/resume` opens
+the configured resume file.
 
 `public/data.json` supplies the existing biography, skills, projects, experience, and education when
 Sanity is not configured or there is no published portfolio document. Once a

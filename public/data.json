@@ -54,6 +54,10 @@
   "projects": [
     {
       "id": 1,
+      "slug": "eviday-course-platform",
+      "featured": true,
+      "category": "Full-stack product",
+      "status": "case study ready",
       "name": "Nanyang Polytechnic, Singapore",
       "projectName": "Eviday Community Centers' Course Platform",
       "year": "2024",
@@ -68,10 +72,21 @@
         "GitHub",
         "Git"
       ],
-      "details": "Implemented the reward management system for customer service staff and users. Developed reusable components and optimized the development workflow."
+      "summary": "A course platform that rewards the people helping community learning happen.",
+      "details": "Implemented the reward management system for customer service staff and users. Developed reusable components and optimized the development workflow.",
+      "role": "Frontend engineer",
+      "problem": "Customer service teams needed a clearer way to manage rewards while users moved through courses and community programs.",
+      "solution": "Built reusable React and Vue components around a reward-management flow, with a data model that kept staff actions and user progress easy to understand.",
+      "technicalDecisions": "Kept the UI component-led, used MySQL for relational records, and stored media in AWS S3 so the system could grow without coupling the interface to individual screens.",
+      "challenges": "Balancing staff workflows with learner-facing simplicity meant making permission-sensitive actions obvious without adding visual noise.",
+      "outcome": "A more consistent development workflow and a reusable foundation for customer-service tooling."
     },
     {
       "id": 2,
+      "slug": "pohmal-delivery-admin",
+      "featured": true,
+      "category": "Operations interface",
+      "status": "shipping / archived",
       "name": "Nawphire Company, Mandalay, Myanmar",
       "projectName": "Pohmal Delivery Website (Admin Panel)",
       "year": "2022",
@@ -82,10 +97,20 @@
         "GitHub",
         "Git"
       ],
-      "details": "Developed admin dashboard features and optimized UI/UX for seamless performance."
+      "summary": "An operations dashboard that makes delivery work easier to scan and act on.",
+      "details": "Developed admin dashboard features and optimized UI/UX for seamless performance.",
+      "role": "Junior frontend developer",
+      "problem": "Delivery operations needed a focused admin surface for managing day-to-day work without slowing down on dense data.",
+      "solution": "Translated UI prototypes into responsive dashboard features and refined the information hierarchy around common operational tasks.",
+      "technicalDecisions": "Used React and Material UI to keep patterns consistent across dashboard views and worked closely with backend teams as API requirements evolved.",
+      "challenges": "The work required keeping large sets of operational information legible at multiple viewport sizes.",
+      "outcome": "A responsive admin experience with clearer task flows and a more consistent visual system."
     },
     {
       "id": 3,
+      "slug": "sugarcane-sales-dashboard",
+      "category": "Data interface",
+      "status": "supporting work",
       "name": "Nawphire Company, Mandalay, Myanmar",
       "projectName": "Ngwe San Young Sugarcane Factory's Sales Management Dashboard",
       "year": "2020",
@@ -97,7 +122,14 @@
         "GitHub",
         "Git"
       ],
-      "details": "Developed sugarcane management database pages, collaborating closely with backend teams."
+      "summary": "A management dashboard for turning factory sales records into usable daily decisions.",
+      "details": "Developed sugarcane management database pages, collaborating closely with backend teams.",
+      "role": "Frontend developer",
+      "problem": "Factory teams needed database-backed pages that made sales and sugarcane records easier to manage.",
+      "solution": "Built the management views in React and collaborated with backend teams to align the interface with the underlying records.",
+      "technicalDecisions": "Used Material UI and CSS for predictable, maintainable layouts that could be extended as the data model changed.",
+      "challenges": "Translating operational terminology into clear UI labels while keeping the data-dense screens approachable.",
+      "outcome": "A clearer frontend layer for sales management workflows."
     }
   ]
 }

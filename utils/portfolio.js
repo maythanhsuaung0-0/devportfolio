@@ -6,6 +6,17 @@ const fallbackPortfolio = { ...localPortfolio, resumeUrl: '/MayAung_resume.pdf' 
 
 const projectFields = `
   "id": _key,
+  "slug": coalesce(slug.current, slug),
+  featured,
+  summary,
+  role,
+  problem,
+  solution,
+  technicalDecisions,
+  challenges,
+  outcome,
+  category,
+  status,
   name,
   projectName,
   year,
@@ -23,7 +34,11 @@ const projectFields = `
     "url": asset->url,
     "width": asset->metadata.dimensions.width,
     "height": asset->metadata.dimensions.height
-  }, [])
+  }, []),
+  "diagram": {
+    "url": diagram.asset->url,
+    "alt": diagram.alt
+  }
 `;
 
 export const portfolioQuery = `*[_type == "portfolio" && _id == "portfolio"][0]{

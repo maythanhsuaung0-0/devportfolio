@@ -1,0 +1,70 @@
+{
+  "local": [
+    {
+      "width": 1425,
+      "rootWidth": 1440,
+      "headerLeft": 85.5,
+      "headerRight": 1339.5,
+      "scrollbarWidth": "auto",
+      "scene": "0"
+    },
+    {
+      "width": 1440,
+      "rootWidth": 1440,
+      "headerLeft": 86.390625,
+      "headerRight": 1353.609375,
+      "scrollbarWidth": "none",
+      "scene": "1"
+    },
+    {
+      "width": 1440,
+      "rootWidth": 1440,
+      "headerLeft": 86.390625,
+      "headerRight": 1353.609375,
+      "scrollbarWidth": "none",
+      "scene": "2"
+    },
+    {
+      "width": 1425,
+      "rootWidth": 1440,
+      "headerLeft": 85.5,
+      "headerRight": 1339.5,
+      "scrollbarWidth": "auto",
+      "scene": "3"
+    }
+  ],
+  "localProject": {
+    "rootWidth": 1425,
+    "headerRight": 1339.5
+  },
+  "demo": {
+    "title": "Lenis – Smooth Scroll",
+    "root": "anton_a8b17dcd-module__Xi7J6a__variable roboto_2384e6da-module__e7HsQW__variable lenis no-scroll",
+    "position": 0,
+    "hasLenis": true,
+    "version": "2.0.0-dev.5",
+    "frames": [
+      [
+        92.89999999999998,
+        0
+      ],
+      [
+        176.10000000000002,
+        0
+      ],
+      [
+        376.20000000000005,
+        0
+      ],
+      [
+        642.8,
+        0
+      ],
+      [
+        1009.5,
+        0
+      ]
+    ],
+    "end": 0
+  }
+}

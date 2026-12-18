@@ -1,0 +1,511 @@
+{
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "scope": "Read-only MaySheCodes UI and UX audit of the local production build using fallback portfolio data, December 14, 2026",
+  "platform": "web",
+  "comparison": "existing-system",
+  "sources": [
+    {
+      "path": "../../.next/BUILD_ID",
+      "sha256": "604239ab1e84fbd6bd9ed3269094a5c7f4c8a7aaf37a19b1d62f9cf4bf2c9e40"
+    },
+    {
+      "path": "../../package.json",
+      "sha256": "714a87463ac4790957d2e6402bd1715f6cf2b6906890bf57948924ae8a659f1e"
+    },
+    {
+      "path": "../../package-lock.json",
+      "sha256": "64a0aa0ff94bf50d0c67321916091703266077f32626b92cddd75257ef3e1909"
+    },
+    {
+      "path": "../../next.config.mjs",
+      "sha256": "8939e97d5179e035d2bf07ca8283e34b1ed4be270de9cdff7d09bd8a39738464"
+    },
+    {
+      "path": "../../public/data.json",
+      "sha256": "c82dd9e2ed56b289e57e208d94207989ec7efc82a9d5589c070cc121106cb8ea"
+    },
+    {
+      "path": "../../reference/portfolio-prototype.html",
+      "sha256": "14b85a8ebe574062a6afb50a984666432a7858fad57daa7240da6dda1d8aa192"
+    },
+    {
+      "path": "../../src/app/layout.js",
+      "sha256": "b1d7a7eb035af2e5eb2e8c0de6989f488fe81fc16ce1b7fc7f4a29916c0a834e"
+    },
+    {
+      "path": "../../src/app/page.js",
+      "sha256": "613c2e99376b11d58d7e9ece9ea29c7043f536ab131c2b06fd9a1341ba29cdaf"
+    },
+    {
+      "path": "../../src/app/work/[slug]/page.js",
+      "sha256": "e37fab5a5d1242236f72b66bd9d7bc3f42cfd336b0a1190f72d48e674ed07f43"
+    },
+    {
+      "path": "../../src/styles/globals.css",
+      "sha256": "e75ae21e6d190ce7996238a47814ea953984929e624465f0c6faeba2e4eedc34"
+    },
+    {
+      "path": "../../src/styles/robot-portfolio.css",
+      "sha256": "956048dcad041b3d70daced2a3ac1b822a0f641dad02946f3e1f71823a391320"
+    },
+    {
+      "path": "../../src/components/RobotPortfolio.js",
+      "sha256": "eee594aadfc115768b1cdff2f3f1244e2cdc06be1fe7a13ccd1d73acdb2c6bfb"
+    },
+    {
+      "path": "../../src/components/useRobotJourney.js",
+      "sha256": "b3f19c8983fa08cdbbdd7a0fed5ee8c97da84d404e693280938f5253438869de"
+    },
+    {
+      "path": "../../src/components/RobotGuide.js",
+      "sha256": "5742543b769284c5c828b81577c5819a450af624b3b1b880a47f9544c59a3840"
+    },
+    {
+      "path": "../../src/components/CoffeeScene.js",
+      "sha256": "7a91d02d5d40b218d6a858e234036a32fb8996b38946dd7531c45194a6f9b6a3"
+    },
+    {
+      "path": "../../src/components/ProjectDelivery.js",
+      "sha256": "c3d2719219d21f39486a406f27722fb411162dfb8006c51b82be33b48063442e"
+    },
+    {
+      "path": "../../src/components/ThemeProvider.js",
+      "sha256": "cbc1b1affd59cf2e85feaa8752946ce0113d66b73753d0646b77cf8a9e5d83b9"
+    },
+    {
+      "path": "../../src/components/ThemeToggle.js",
+      "sha256": "ebc56efa4a94fd0849bc0b09db45ae5ec7e3dd82d72109ef1b7cc1dc9e7b13d8"
+    },
+    {
+      "path": "../../src/components/CursorSparkles.js",
+      "sha256": "cc1a72e55e23a64df9909aca36958aea28edfff7960da7a29a754c7334a242b4"
+    },
+    {
+      "path": "../../src/components/Navbar.js",
+      "sha256": "b755e64391c83823171b14fea481b27af793fdae3360fd6e5ef816388e7210d2"
+    },
+    {
+      "path": "../../utils/coffeePose.js",
+      "sha256": "2b6967d6def5766a8087575531a071bda8a48a6397189e068d0b33fabcaef638"
+    },
+    {
+      "path": "../../utils/journeyScroll.js",
+      "sha256": "f69c92e756da072130760b0639cdffdb6f8b2f17da933c79d2c406b47e7b6c88"
+    },
+    {
+      "path": "../../utils/portfolio.js",
+      "sha256": "63e67c4e3035f5e8f0937a84e367f896217ebe25b82934cc78af1f9261fd31c0"
+    },
+    {
+      "path": "../../utils/projectRoutes.js",
+      "sha256": "5ffb9fed12c046bae89f75d7ddf9e35e650c6315acb83530e645839053bf55c6"
+    }
+  ],
+  "references": [
+    {
+      "path": "../m0/desktop-home.png",
+      "kind": "image",
+      "sha256": "71331ebc0f75d4ddcc005ebd1c3d0ac1ad9b6a8dd2e3d06ad38b83b0a293e4c1"
+    },
+    {
+      "path": "../m0/desktop-delivery-carry.png",
+      "kind": "image",
+      "sha256": "dec7759af9a46a8c41b1cfce4550f841508456552d1b754110aab92d76500dd4"
+    },
+    {
+      "path": "../m0/mobile-contact.png",
+      "kind": "image",
+      "sha256": "b13806a3893c01549f4d72f5e6bf4613da1ef7ab30419a25bf30cf1c83e8995e"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "id": "desktop-journey",
+      "kind": "visual"
+    },
+    {
+      "id": "portrait-journey",
+      "kind": "visual"
+    },
+    {
+      "id": "compact-work",
+      "kind": "interaction"
+    },
+    {
+      "id": "short-landscape",
+      "kind": "interaction"
+    },
+    {
+      "id": "secondary-contrast",
+      "kind": "visual"
+    },
+    {
+      "id": "work-return",
+      "kind": "interaction"
+    },
+    {
+      "id": "desktop-case-start",
+      "kind": "visual"
+    },
+    {
+      "id": "case-study-delivery",
+      "kind": "interaction"
+    },
+    {
+      "id": "about-focus",
+      "kind": "interaction"
+    },
+    {
+      "id": "narrow-about",
+      "kind": "visual"
+    },
+    {
+      "id": "reduced-contact",
+      "kind": "interaction"
+    },
+    {
+      "id": "reduced-replay",
+      "kind": "interaction"
+    }
+  ],
+  "checks": [
+    {
+      "id": "desktop-journey",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Home, Work and settled Contact",
+      "observed": "Cream canvas, large headings, alternating circles and guide are present in the rendered scenes.",
+      "steps": [],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 1440,
+        "height": 900
+      },
+      "artifacts": [
+        {
+          "path": "desktop-home.png",
+          "kind": "image",
+          "sha256": "7654d4b62d797ba1bb8b5fb4f6d423a7bbe4d2ca22bf682e663471ed67c74d07"
+        },
+        {
+          "path": "desktop-work.png",
+          "kind": "image",
+          "sha256": "8e1f1729803a1c40770dc8edbd2650d61a57f6a1e75617cd751021a4f1cea018"
+        },
+        {
+          "path": "desktop-contact.png",
+          "kind": "image",
+          "sha256": "85152bd5dd69672eb187bb74504914741fb339496caeec9de573cf5be11e1ede"
+        }
+      ]
+    },
+    {
+      "id": "portrait-journey",
+      "kind": "visual",
+      "status": "pass",
+      "state": "Standard portrait Home and Contact",
+      "observed": "Primary actions were visible and the Contact guide was seated below the copy.",
+      "steps": [],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 390,
+        "height": 844
+      },
+      "artifacts": [
+        {
+          "path": "mobile-home.png",
+          "kind": "image",
+          "sha256": "0e6035a5e66b8a8c88fc70269806313f2a9ef15aa66023992445b24c6fb2022d"
+        },
+        {
+          "path": "mobile-contact.png",
+          "kind": "image",
+          "sha256": "69228e79067317f4e9ddfd814713948eff357945fcf365e54933c419e6364650"
+        }
+      ]
+    },
+    {
+      "id": "compact-work",
+      "kind": "interaction",
+      "status": "fail",
+      "state": "Narrow Work list before and after more projects",
+      "observed": "The orbit intercepted a hit test on the left part of project two. The separate arrow revealed the final project.",
+      "steps": [
+        "Open Work at 320×568.",
+        "Hit-test the left and right parts of the second link.",
+        "Activate the down arrow and verify the last link is reachable."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 320,
+        "height": 568
+      },
+      "artifacts": [
+        {
+          "path": "narrow-work.png",
+          "kind": "image",
+          "sha256": "15a23f9001f83f20298b5ca7b2a4674f038ff38cf91024ca7daff54df8c1fa68"
+        },
+        {
+          "path": "narrow-work-more-projects.png",
+          "kind": "image",
+          "sha256": "f6bca3649fbe6d3f58d791c7aee635dc38048d096507e0bca42f0ab58d914337"
+        }
+      ]
+    },
+    {
+      "id": "short-landscape",
+      "kind": "interaction",
+      "status": "fail",
+      "state": "Home and Contact in landscape",
+      "observed": "The fixed copy area clipped both primary actions, and a Contact text swipe left its CTA partially clipped.",
+      "steps": [
+        "Open Home at 667×375.",
+        "Open Contact and wait for the guide to sit.",
+        "Swipe up on the visible Contact copy and hit-test the CTA center."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 667,
+        "height": 375
+      },
+      "artifacts": [
+        {
+          "path": "landscape-home.png",
+          "kind": "image",
+          "sha256": "6d2a575c60d1ae2e5344610c38f7b454281b172e817a95c75dd07dd8ed07a9ba"
+        },
+        {
+          "path": "landscape-contact.png",
+          "kind": "image",
+          "sha256": "63e3136dbec3c2db34080c75518c69ab76ee74d05036718190ddd10cb95c623b"
+        },
+        {
+          "path": "landscape-contact-text-swipe.png",
+          "kind": "image",
+          "sha256": "86d36c93a58676926d512ac1a1bf1fba50b56b8637bc3fd5682c37d3b82e1338"
+        }
+      ]
+    },
+    {
+      "id": "secondary-contrast",
+      "kind": "visual",
+      "status": "fail",
+      "state": "Inactive navigation and Work categories",
+      "observed": "Computed foreground/background ratios were 3.19:1 for navigation and 4.03:1 for project metadata.",
+      "steps": [],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 1440,
+        "height": 900
+      },
+      "artifacts": [
+        {
+          "path": "desktop-work.png",
+          "kind": "image",
+          "sha256": "8e1f1729803a1c40770dc8edbd2650d61a57f6a1e75617cd751021a4f1cea018"
+        }
+      ]
+    },
+    {
+      "id": "work-return",
+      "kind": "interaction",
+      "status": "fail",
+      "state": "Work to Eviday case study and browser Back",
+      "observed": "Work was the departure scene. Browser Back returned to Home at scroll offset zero. Captures show the departure and destination states before Back.",
+      "steps": [
+        "Activate Work from Home.",
+        "Open Eviday from the Work list.",
+        "Use browser Back and inspect the active scene and scroll position."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 1440,
+        "height": 900
+      },
+      "artifacts": [
+        {
+          "path": "desktop-work.png",
+          "kind": "image",
+          "sha256": "8e1f1729803a1c40770dc8edbd2650d61a57f6a1e75617cd751021a4f1cea018"
+        },
+        {
+          "path": "desktop-project-delivery.png",
+          "kind": "image",
+          "sha256": "c9bbc1e457e50672e136c274854f330c0aa12eca33af098a11cf08672d4e1838"
+        }
+      ]
+    },
+    {
+      "id": "desktop-case-start",
+      "kind": "visual",
+      "status": "fail",
+      "state": "Eviday case study opening",
+      "observed": "The illustration starts at about y=718 and the guide is below the 900 px fold during the opening animation.",
+      "steps": [],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 1440,
+        "height": 900
+      },
+      "artifacts": [
+        {
+          "path": "desktop-project-start.png",
+          "kind": "image",
+          "sha256": "3ba4f60c8ca34460e96eb0ba68d3af6cac91b4c8c311dca6ef4a5dd49a8313b2"
+        }
+      ]
+    },
+    {
+      "id": "case-study-delivery",
+      "kind": "interaction",
+      "status": "fail",
+      "state": "Mobile Eviday delivery and replay",
+      "observed": "Cargo clipped the illustration captions, pills temporarily obscured reading during a scroll, and keyboard activation of Replay lost focus.",
+      "steps": [
+        "Open Eviday on mobile.",
+        "Focus Replay and activate it with Enter.",
+        "Scroll 400 px during delivery and inspect the drawings and visible tech stack."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 390,
+        "height": 844
+      },
+      "artifacts": [
+        {
+          "path": "mobile-project-top.png",
+          "kind": "image",
+          "sha256": "10f1c3d12a186e749166a6bdc876cbe91b7cb80b0ae70600f2a3e95d8e45f09a"
+        },
+        {
+          "path": "mobile-project-during-scroll.png",
+          "kind": "image",
+          "sha256": "478aa36dab192866d05d28e549eea9581109dd0d8e5720a7dd2b16697c77c440"
+        },
+        {
+          "path": "mobile-project-reading.png",
+          "kind": "image",
+          "sha256": "c4075cd8ad0e0282bd38cfc18e3c0c41dccedc6ce430d5e72951e57aa396f13e"
+        }
+      ]
+    },
+    {
+      "id": "about-focus",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Expanded About and experience",
+      "observed": "Enter on More about me revealed the content and moved focus to the expanded section.",
+      "steps": [
+        "Open About.",
+        "Focus More about me and activate it using Enter.",
+        "Inspect the expanded section and focused element."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 1440,
+        "height": 900
+      },
+      "artifacts": [
+        {
+          "path": "desktop-about-open.png",
+          "kind": "image",
+          "sha256": "0d7b36dd67a0ff30143288902c70de7a525f201604f14953b00b5673bb4e32f7"
+        }
+      ]
+    },
+    {
+      "id": "narrow-about",
+      "kind": "visual",
+      "status": "fail",
+      "state": "About preview in narrow portrait",
+      "observed": "The 36 px preview pane cut a sentence mid-thought. The More about me link remained visible and hit-testable.",
+      "steps": [],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 320,
+        "height": 568
+      },
+      "artifacts": [
+        {
+          "path": "narrow-about.png",
+          "kind": "image",
+          "sha256": "1640564cd54cf8fd5a6653e6983ced39b747c5b67fbbf9da27213b91734ebef9"
+        }
+      ]
+    },
+    {
+      "id": "reduced-contact",
+      "kind": "interaction",
+      "status": "pass",
+      "state": "Contact with reduced motion",
+      "observed": "The guide reaches its static seated cup pose with the jump disabled and Get in touch visible.",
+      "steps": [
+        "Enable prefers-reduced-motion.",
+        "Open Contact directly.",
+        "Inspect the cup, animation style and primary action."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 390,
+        "height": 844
+      },
+      "artifacts": [
+        {
+          "path": "mobile-reduced-contact.png",
+          "kind": "image",
+          "sha256": "1fae4c29c9dd51c6e3a6e5ae95b0ee88f1899f925e4e47c7c967dc0f6615c968"
+        }
+      ]
+    },
+    {
+      "id": "reduced-replay",
+      "kind": "interaction",
+      "status": "fail",
+      "state": "Eviday replay with reduced motion",
+      "observed": "Replay remained enabled, but no pills launched. All nine technology tags remained available.",
+      "steps": [
+        "Enable prefers-reduced-motion and open Eviday.",
+        "Activate Replay and count animated pills and semantic technology tags."
+      ],
+      "environment": {
+        "kind": "browser",
+        "name": "Chromium 158 headless, Linux",
+        "width": 390,
+        "height": 844
+      },
+      "artifacts": [
+        {
+          "path": "mobile-project-reduced.png",
+          "kind": "image",
+          "sha256": "aca1950b81db0e339949bf6ba697c42badb3c857ac18ef82ffb23809c638a4e3"
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "path": "observations.json",
+      "sha256": "663cfccbe88d0e3caf44b18979f5183ad211d9a99511ee77c0b604aeae315f11"
+    },
+    {
+      "path": "targeted-observations.json",
+      "sha256": "1f997690482703249f22cd4053e9f43c3eecb9309603b0a2953c28a0cc618d28"
+    }
+  ],
+  "unresolved": [
+    "Responsive clipping and project row occlusion, secondary contrast, Work return state, delivery layout and overlay, focus and state labels, and clipped About excerpts are open audit findings.",
+    "Live Sanity media and portfolio parity, physical hardware, Safari and Firefox, browser zoom, real screen-reader output, and representative performance were outside this local audit."
+  ]
+}

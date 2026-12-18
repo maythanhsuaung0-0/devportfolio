@@ -1,0 +1,91 @@
+{
+  "landscapeTouchBefore": {
+    "top": 0,
+    "stage": "3",
+    "x": 589.625,
+    "y": 186.984375,
+    "ctaHit": false
+  },
+  "landscapeTouchAfter": {
+    "top": 100,
+    "stage": "3",
+    "x": 589.625,
+    "y": 186.984375,
+    "ctaHit": false
+  },
+  "workBefore": {
+    "selected": [
+      "Eviday Community Centers' Course PlatformFull-stack product↗",
+      "Pohmal Delivery Website (Admin Panel)Operations interface↗",
+      "Ngwe San Young Sugarcane Factory's Sales Management DashboardData interface↗"
+    ],
+    "bubble": {
+      "x": 2.4982681274414062,
+      "y": 304.41119384765625,
+      "width": 142.16909790039062,
+      "height": 43.0838623046875,
+      "top": 304.41119384765625,
+      "right": 144.66736602783203,
+      "bottom": 347.49505615234375,
+      "left": 2.4982681274414062
+    },
+    "second": {
+      "x": 25.59375,
+      "y": 324.03125,
+      "width": 268.796875,
+      "height": 72.875,
+      "top": 324.03125,
+      "right": 294.390625,
+      "bottom": 396.90625,
+      "left": 25.59375
+    },
+    "secondLeft": {
+      "tag": "DIV",
+      "className": "robot-orbit",
+      "sameLink": false
+    },
+    "secondRight": {
+      "tag": "B",
+      "className": null,
+      "sameLink": true
+    },
+    "cue": "Scroll to more projects"
+  },
+  "workAfter": {
+    "scrollTop": 95,
+    "scrollRoom": 100,
+    "cue": "Scroll to more projects",
+    "lastHit": true,
+    "href": "/work/sugarcane-sales-dashboard"
+  },
+  "explicitBack": {
+    "active": "Work",
+    "listScrollTop": 0
+  },
+  "caseStudies": {
+    "eviday-course-platform": {
+      "guideTop": 905.796875,
+      "widgetTop": 717.9375,
+      "titleTop": 181.5,
+      "viewportHeight": 900
+    },
+    "pohmal-delivery-admin": {
+      "guideTop": 855.015625,
+      "widgetTop": 667.15625,
+      "titleTop": 181.5,
+      "viewportHeight": 900
+    },
+    "sugarcane-sales-dashboard": {
+      "guideTop": 911.234375,
+      "widgetTop": 723.375,
+      "titleTop": 181.5,
+      "viewportHeight": 900
+    }
+  },
+  "reducedReplay": {
+    "button": true,
+    "flying": 0,
+    "guideAnimation": "none",
+    "tech": 9
+  }
+}

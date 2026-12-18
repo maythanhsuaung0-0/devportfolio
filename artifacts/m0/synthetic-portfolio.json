@@ -1,0 +1,11 @@
+{
+  "aboutMe": "Synthetic biography for local layout checks.",
+  "skills": { "frontend": [], "backend": [], "languages": [], "dataAndDeployment": [], "designAndWorkflow": [] },
+  "resumeUrl": "/synthetic-resume.pdf",
+  "experience": [],
+  "education": [],
+  "projects": [
+    { "id": "fixture-empty", "slug": null, "projectName": "Synthetic project without a stack", "tools": [], "links": [], "photos": [] },
+    { "id": "fixture-long", "slug": "synthetic-long-stack", "projectName": "Synthetic project with a longer stack", "tools": ["Tool A", "Tool B", "Tool C", "Tool D", "Tool E", "An intentionally long technology label"], "links": [], "photos": [] }
+  ]
+}

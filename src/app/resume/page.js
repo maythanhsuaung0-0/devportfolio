@@ -9,7 +9,7 @@ export default async function ResumePage() {
   }
 
   return (
-    <main className="p-6">
+    <main className="mx-[20%] w-[60%] py-6">
       Resume is not available yet.
     </main>
   );

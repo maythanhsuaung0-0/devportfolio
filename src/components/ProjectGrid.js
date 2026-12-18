@@ -1,238 +1,43 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
-import { useEffect, useId, useRef, useState } from "react";
-import { flushSync } from "react-dom";
-import RevealWords from "./RevealWords";
+import Link from "next/link";
 import ProjectArtwork from "./ProjectArtwork";
+import { projectRoute } from "../../utils/projectRoutes";
 
-const tones = ["rose", "blush", "petal"];
+const cardColors = ["#c7b8ea", "#e895a3", "#ffc2d2", "#b8a7df"];
 
-function ProjectTools({ tools = [] }) {
-  if (!tools.length) return null;
+export default function ProjectGrid({ projects = [] }) {
+  const [selected, setSelected] = useState(0);
+  if (!projects.length) return <p>No projects published yet.</p>;
 
-  return (
-    <dl className="project-tools">
-      <dt>Technologies used</dt>
-      <dd>{tools.join(", ")}</dd>
-    </dl>
-  );
-}
+  const index = selected % projects.length;
+  const project = projects[index];
+  const photo = project.photos?.find((item) => item.url);
+  const slug = projectRoute(project, index, projects);
+  const advance = (direction) => setSelected((current) => (current + direction + projects.length) % projects.length);
+  const layers = Math.min(projects.length - 1, 3);
 
-function ProjectLinks({ links = [] }) {
-  const availableLinks = links.filter(link => link.url);
-  if (!availableLinks.length) return null;
-
-  return (
-    <div className="project-links" aria-label="Project links">
-      {availableLinks.map((link, index) => (
-        <a
-          className="project-link-button"
-          href={link.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          key={link.id ?? `${link.url}-${index}`}
-        >
-          {link.label || "Visit project"}
-          <span aria-hidden="true">↗</span>
-        </a>
-      ))}
-    </div>
-  );
-}
-
-function ProjectGallery({ project }) {
-  const photos = (project.photos ?? []).filter(photo => photo.url);
-  if (!photos.length) return null;
-  const columns = photos.length === 1 ? 1 : photos.length <= 4 ? 2 : 3;
-  const mobileColumns = photos.length === 1 ? 1 : 2;
-  const imageSizes = photos.length === 1
-    ? "(max-width: 700px) 100vw, 960px"
-    : columns === 2
-      ? "(max-width: 700px) 50vw, 480px"
-      : "(max-width: 700px) 50vw, 320px";
-
-  return (
-    <section
-      className={`project-gallery${photos.length === 1 ? " project-gallery--single" : ""}`}
-      aria-label={`${project.projectName} photos`}
-      style={{
-        "--project-gallery-columns": columns,
-        "--project-gallery-rows": Math.ceil(photos.length / columns),
-        "--project-gallery-mobile-columns": mobileColumns,
-        "--project-gallery-mobile-rows": Math.ceil(photos.length / mobileColumns),
-      }}
-    >
-      {photos.map((photo, index) => (
-        <figure key={photo.id ?? `${photo.url}-${index}`}>
-          <div className="project-gallery-media">
-            <Image
-              src={photo.url}
-              alt={photo.alt || ""}
-              fill
-              sizes={imageSizes}
-              className="project-gallery-image"
-            />
-          </div>
-          {photo.caption && <figcaption>{photo.caption}</figcaption>}
-        </figure>
-      ))}
-    </section>
-  );
-}
-
-function ProjectDetails({ project }) {
-  return (
-    <div className="project-details">
-      {project.name && <p className="project-context">{project.name}</p>}
-      {project.details && <p className="project-description">{project.details}</p>}
-      <ProjectTools tools={project.tools} />
-      <ProjectLinks links={project.links} />
-      <ProjectGallery project={project} />
-    </div>
-  );
-}
-
-export default function ProjectGrid({ projects }) {
-  const [selected, setSelected] = useState(null);
-  const dialog = useRef(null);
-  const dialogTitle = useRef(null);
-  const origin = useRef(null);
-  const transition = useRef(null);
-  const titleId = useId();
-
-  useEffect(() => () => transition.current?.skipTransition(), []);
-
-  const clearNames = () => {
-    [origin.current, origin.current?.querySelector(".project-card-name"), origin.current?.querySelector(".project-artwork"), dialog.current, dialogTitle.current, dialog.current?.querySelector(".project-artwork")]
-      .forEach(element => element?.style.removeProperty("view-transition-name"));
-  };
-
-  const nameView = (surface, title) => {
-    if (surface) surface.style.viewTransitionName = "project-surface";
-    if (title) title.style.viewTransitionName = "project-title";
-    const artwork = surface?.querySelector(".project-artwork");
-    if (artwork) artwork.style.viewTransitionName = "project-artwork";
-  };
-
-  const changeView = (surface, title, update) => {
-    transition.current?.skipTransition();
-    clearNames();
-
-    if (!document.startViewTransition || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      update(false);
-      return;
-    }
-
-    nameView(surface, title);
-    const current = document.startViewTransition(() => update(true));
-    transition.current = current;
-    // A browser may skip the animation when the tab is hidden or another transition starts.
-    current.ready.catch(() => {});
-    const finish = () => {
-      if (transition.current !== current) return;
-      clearNames();
-      transition.current = null;
-    };
-    current.finished.then(finish, finish);
-  };
-
-  const openProject = (event, project, index) => {
-    // Native details keep every project readable before hydration and without JavaScript.
-    if (typeof dialog.current?.showModal !== "function") return;
-    event.preventDefault();
-    if (dialog.current.open) return;
-    origin.current = event.currentTarget;
-
-    changeView(origin.current, origin.current.querySelector(".project-card-name"), animate => {
-      clearNames();
-      flushSync(() => setSelected({ project, index }));
-      if (animate) nameView(dialog.current, dialogTitle.current);
-      dialog.current.showModal();
-      dialog.current.scrollTop = 0;
-    });
-  };
-
-  const closeProject = () => {
-    if (!dialog.current?.open) return;
-    changeView(dialog.current, dialogTitle.current, animate => {
-      clearNames();
-      dialog.current.close();
-      if (animate) nameView(origin.current, origin.current?.querySelector(".project-card-name"));
-      origin.current?.focus({ preventScroll: true });
-    });
-  };
-
-  const handleBackdrop = event => {
-    if (event.target !== event.currentTarget) return;
-    const { left, right, top, bottom } = event.currentTarget.getBoundingClientRect();
-    if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) closeProject();
-  };
-
-  if (!projects.length) return <p><RevealWords>Project details are coming soon.</RevealWords></p>;
-
-  return (
-    <>
-      <div className="project-grid">
-        {projects.map((project, index) => (
-          <details
-            className="project-tile"
-            data-project-selected={selected?.index === index ? "" : undefined}
-            style={{ "--project-color": `var(--project-${tones[index % tones.length]})` }}
-            key={project.id ?? index}
-          >
-            <summary className="project-card" aria-haspopup="dialog" onClick={event => openProject(event, project, index)}>
-              <span className="project-card-meta">
-                <span><RevealWords>{project.year}</RevealWords></span>
-                <ProjectArtwork index={index} className="project-card-artwork" />
-              </span>
-              <span className="project-card-name"><RevealWords>{project.projectName}</RevealWords></span>
-            </summary>
-            <div className="project-inline-details"><ProjectDetails project={project} /></div>
-          </details>
-        ))}
+  return <div className="work-deck max-[700px]:grid-cols-1 max-[700px]:gap-[55px] max-[700px]:pr-[22px] grid grid-cols-[minmax(0,1.05fr)_minmax(0,.9fr)] items-center gap-[clamp(65px,8vw,110px)] pb-[65px] pt-[5px]">
+    <div className="work-deck__stack relative isolate">
+      {Array.from({ length: layers }, (_, layer) => {
+        const targetIndex = (index + layer + 1) % projects.length;
+        return <button className={`work-deck__layer work-deck__layer--${layer + 1}`} type="button" style={{ backgroundColor: cardColors[targetIndex % cardColors.length] }} onClick={() => setSelected(targetIndex)} aria-label={`Show ${projects[targetIndex].projectName}`} key={targetIndex} />;
+      })}
+      <div className="work-deck__card max-[700px]:p-4 relative z-[4] flex w-full flex-col items-stretch p-[22px] text-left text-[#3b1726] shadow-[0_12px_20px_#3b172625]" style={{ backgroundColor: cardColors[index % cardColors.length] }}>
+        <span className="work-deck__card-meta flex min-h-[42px] items-center justify-between text-[13px] font-bold"><span>{project.year || "Project"} · No. {index + 1}</span><ProjectArtwork index={index} /></span>
+        <span className="work-deck__visual max-[700px]:min-h-[175px] relative my-3 flex min-h-[200px] items-center justify-center gap-3.5 overflow-hidden rounded-[15px] border-2 border-dashed border-[#3b17264a] bg-[#ffffff55] text-sm">{photo ? <Image src={photo.url} alt="" fill sizes="(max-width: 700px) 85vw, 520px" /> : <><ProjectArtwork index={index} /><span>{project.category || "Selected work"}</span></>}</span>
+        <span className="work-deck__card-title font-[var(--font-heading)] text-[clamp(25px,2.3vw,34px)] font-normal leading-[1.1] tracking-[-.04em]">{project.projectName}</span>
       </div>
-
-      <dialog
-        ref={dialog}
-        className="project-dialog"
-        style={selected ? { "--project-color": `var(--project-${tones[selected.index % tones.length]})` } : undefined}
-        aria-labelledby={titleId}
-        onCancel={event => { event.preventDefault(); closeProject(); }}
-        onClick={handleBackdrop}
-      >
-        {selected && (
-          <div className="project-dialog-content">
-            <div className="project-dialog-toolbar">
-              <button type="button" className="project-close" onClick={closeProject} aria-label="Back to projects" autoFocus>
-                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
-                  <path d="M27 16H5m10-10L5 16l10 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </button>
-            </div>
-            <div className="project-dialog-layout">
-              <div className="project-dialog-overview">
-                <ProjectArtwork index={selected.index} />
-                <h2 ref={dialogTitle} id={titleId} className="project-dialog-title">{selected.project.projectName}</h2>
-                <div className="project-dialog-meta">
-                  {selected.project.name && <p className="project-context">{selected.project.name}</p>}
-                  {selected.project.year && <p className="project-year">{selected.project.year}</p>}
-                </div>
-                <ProjectTools tools={selected.project.tools} />
-                <ProjectLinks links={selected.project.links} />
-              </div>
-              {selected.project.details && (
-                <div className="project-dialog-description">
-                  {selected.project.details.split(/\n\s*\n/).filter(paragraph => paragraph.trim()).map((paragraph, index) => (
-                    <p key={index}>{paragraph}</p>
-                  ))}
-                </div>
-              )}
-            </div>
-            <ProjectGallery project={selected.project} />
-          </div>
-        )}
-      </dialog>
-    </>
-  );
+    </div>
+    <div className="work-deck__details" aria-live="polite">
+      <p className="work-deck__count text-[13px] font-bold text-[var(--secondary)]">Card {index + 1} of {projects.length}</p>
+      <h3>{project.projectName}</h3>
+      <p className="work-deck__summary text-lg leading-[1.5]">{project.summary || project.details}</p>
+      <div className="work-deck__tags">{(project.tools || []).slice(0, 3).map((tool) => <span key={tool}>{tool}</span>)}</div>
+      <div className="work-deck__links">{(project.links || []).filter((link) => link.url).map((link, i) => <a className={i === 0 ? "work-deck__primary" : "work-deck__external"} href={link.url} target="_blank" rel="noreferrer" key={link.id ?? i}>{link.label || "Visit project"} ↗</a>)}<Link className="work-deck__case ml-1" href={`/work/${slug}`}>Read case study →</Link></div>
+      {projects.length > 1 && <><div className="work-deck__controls"><button type="button" onClick={() => advance(-1)}>← Back</button><button type="button" onClick={() => advance(1)}>Shuffle →</button></div><p className="work-deck__hint max-[700px]:max-w-[35ch] mt-3 text-[13px] text-[var(--secondary)]">Hover the deck to fan it out. Select a card to bring it forward.</p></>}
+    </div>
+  </div>;
 }

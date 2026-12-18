@@ -1,0 +1,2080 @@
+{
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "desktopHome": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 900,
+      "top": 0,
+      "right": 1425,
+      "bottom": 900,
+      "left": 0
+    },
+    "copy": {
+      "height": 369.359375,
+      "scrollHeight": 369,
+      "scrollWidth": 499,
+      "width": 498.75,
+      "top": 245.3203125,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 114,
+      "y": 245.3203125,
+      "right": 612.75,
+      "bottom": 614.6796875,
+      "left": 114
+    },
+    "heading": {
+      "x": 114,
+      "y": 279.8203125,
+      "width": 498.75,
+      "height": 165.5625,
+      "top": 279.8203125,
+      "right": 612.75,
+      "bottom": 445.3828125,
+      "left": 114,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "99.75px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 114,
+      "y": 570.8828125,
+      "width": 160.703125,
+      "height": 43.796875,
+      "top": 570.8828125,
+      "right": 274.703125,
+      "bottom": 614.6796875,
+      "left": 114,
+      "label": "Follow my little robot →",
+      "hit": true
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "12px",
+        "x": 1128.984375,
+        "y": 13.09375,
+        "width": 32.015625,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1161,
+        "bottom": 50.890625,
+        "left": 1128.984375
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1187,
+        "y": 13.09375,
+        "width": 27.78125,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1214.78125,
+        "bottom": 50.890625,
+        "left": 1187
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1240.78125,
+        "y": 13.09375,
+        "width": 31.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1272.140625,
+        "bottom": 50.890625,
+        "left": 1240.78125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1298.140625,
+        "y": 13.09375,
+        "width": 41.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1339.5,
+        "bottom": 50.890625,
+        "left": 1298.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "01 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "keyboardEntry": {
+    "input": {
+      "element": "BUTTON",
+      "name": "Work",
+      "label": null
+    },
+    "enterActivated": true
+  },
+  "keyboardWork": {
+    "focus": {
+      "element": "BUTTON",
+      "name": "Work",
+      "label": null
+    },
+    "ax": [
+      {
+        "name": "Journey progress",
+        "role": "slider",
+        "props": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ],
+          [
+            "settable",
+            true
+          ],
+          [
+            "orientation",
+            "horizontal"
+          ],
+          [
+            "valuemin",
+            0
+          ],
+          [
+            "valuemax",
+            3
+          ],
+          [
+            "valuetext",
+            "1"
+          ]
+        ]
+      },
+      {
+        "name": "Home",
+        "role": "button",
+        "props": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ]
+        ]
+      },
+      {
+        "name": "Work",
+        "role": "button",
+        "props": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ],
+          [
+            "focused",
+            true
+          ]
+        ]
+      },
+      {
+        "name": "About",
+        "role": "button",
+        "props": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ]
+        ]
+      },
+      {
+        "name": "Contact",
+        "role": "button",
+        "props": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ]
+        ]
+      },
+      {
+        "name": "Things I've built.",
+        "role": "heading",
+        "props": [
+          [
+            "level",
+            2
+          ]
+        ]
+      },
+      {
+        "name": "Home",
+        "role": "StaticText",
+        "props": []
+      },
+      {
+        "name": "Work",
+        "role": "StaticText",
+        "props": []
+      },
+      {
+        "name": "About",
+        "role": "StaticText",
+        "props": []
+      },
+      {
+        "name": "Contact",
+        "role": "StaticText",
+        "props": []
+      },
+      {
+        "name": "Home",
+        "role": "InlineTextBox",
+        "props": []
+      },
+      {
+        "name": "Work",
+        "role": "InlineTextBox",
+        "props": []
+      },
+      {
+        "name": "About",
+        "role": "InlineTextBox",
+        "props": []
+      },
+      {
+        "name": "Contact",
+        "role": "InlineTextBox",
+        "props": []
+      }
+    ],
+    "nextTab": {
+      "element": "BUTTON",
+      "name": "About",
+      "label": null
+    }
+  },
+  "desktopWork": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900,
+      "top": 0,
+      "right": 1440,
+      "bottom": 900,
+      "left": 0
+    },
+    "copy": {
+      "height": 447.375,
+      "scrollHeight": 447,
+      "scrollWidth": 504,
+      "width": 504,
+      "top": 206.3125,
+      "overflow": "visible",
+      "bar": "none",
+      "x": 604.796875,
+      "y": 206.3125,
+      "right": 1108.796875,
+      "bottom": 653.6875,
+      "left": 604.796875
+    },
+    "heading": {
+      "x": 604.796875,
+      "y": 240.8125,
+      "width": 504,
+      "height": 167.3125,
+      "top": 240.8125,
+      "right": 1108.796875,
+      "bottom": 408.125,
+      "left": 604.796875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "100.8px",
+      "weight": "700"
+    },
+    "cta": null,
+    "bio": null,
+    "list": {
+      "height": 219.5625,
+      "scrollHeight": 220,
+      "scrollWidth": 504,
+      "width": 504,
+      "top": 434.125,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 604.796875,
+      "y": 434.125,
+      "right": 1108.796875,
+      "bottom": 653.6875,
+      "left": 604.796875,
+      "label": "Continue to About",
+      "metadataColor": "rgb(119, 119, 119)"
+    },
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1143.09375,
+        "y": 13.09375,
+        "width": 32.015625,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1175.109375,
+        "bottom": 50.890625,
+        "left": 1143.09375
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "12px",
+        "x": 1201.109375,
+        "y": 13.09375,
+        "width": 27.78125,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1228.890625,
+        "bottom": 50.890625,
+        "left": 1201.109375
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1254.890625,
+        "y": 13.09375,
+        "width": 31.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1286.25,
+        "bottom": 50.890625,
+        "left": 1254.890625
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1312.25,
+        "y": 13.09375,
+        "width": 41.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1353.609375,
+        "bottom": 50.890625,
+        "left": 1312.25
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "02 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "desktopProject": {
+    "heading": "Eviday Community Centers' Course Platform",
+    "top": {
+      "x": 750.109375,
+      "y": 181.5,
+      "width": 589.390625,
+      "height": 209.4375,
+      "top": 181.5,
+      "right": 1339.5,
+      "bottom": 390.9375,
+      "left": 750.109375
+    },
+    "stack": 9
+  },
+  "projectBack": {
+    "hash": "",
+    "active": "Home",
+    "scroll": 0
+  },
+  "aboutKeyboardActivated": true,
+  "aboutDisclosure": {
+    "focus": {
+      "element": "SECTION",
+      "name": "About & experienceI started coding after high school an",
+      "label": null
+    },
+    "articles": 4
+  },
+  "desktopContact": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 1425,
+      "height": 900,
+      "top": 0,
+      "right": 1425,
+      "bottom": 900,
+      "left": 0
+    },
+    "copy": {
+      "height": 354.15625,
+      "scrollHeight": 354,
+      "scrollWidth": 499,
+      "width": 498.75,
+      "top": 252.921875,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 655.5,
+      "y": 252.921875,
+      "right": 1154.25,
+      "bottom": 607.078125,
+      "left": 655.5
+    },
+    "heading": {
+      "x": 655.5,
+      "y": 287.421875,
+      "width": 498.75,
+      "height": 165.5625,
+      "top": 287.421875,
+      "right": 1154.25,
+      "bottom": 452.984375,
+      "left": 655.5,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "99.75px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 655.5,
+      "y": 521.484375,
+      "width": 111.25,
+      "height": 43.796875,
+      "top": 521.484375,
+      "right": 766.75,
+      "bottom": 565.28125,
+      "left": 655.5,
+      "label": "Get in touch ↗",
+      "hit": true
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1128.984375,
+        "y": 13.09375,
+        "width": 32.015625,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1161,
+        "bottom": 50.890625,
+        "left": 1128.984375
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1187,
+        "y": 13.09375,
+        "width": 27.78125,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1214.78125,
+        "bottom": 50.890625,
+        "left": 1187
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 1240.78125,
+        "y": 13.09375,
+        "width": 31.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1272.140625,
+        "bottom": 50.890625,
+        "left": 1240.78125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "12px",
+        "x": 1298.140625,
+        "y": 13.09375,
+        "width": 41.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 1339.5,
+        "bottom": 50.890625,
+        "left": 1298.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "04 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": true,
+    "coffeeInViewport": true
+  },
+  "mobileHome": {
+    "viewport": [
+      390,
+      844
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "top": 0,
+      "right": 390,
+      "bottom": 844,
+      "left": 0
+    },
+    "copy": {
+      "height": 221.515625,
+      "scrollHeight": 222,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 182.125,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 31.1875,
+      "y": 182.125,
+      "right": 358.78125,
+      "bottom": 403.640625,
+      "left": 31.1875
+    },
+    "heading": {
+      "x": 31.1875,
+      "y": 210.625,
+      "width": 327.59375,
+      "height": 64.71875,
+      "top": 210.625,
+      "right": 358.78125,
+      "bottom": 275.34375,
+      "left": 31.1875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "39px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 31.1875,
+      "y": 359.84375,
+      "width": 160.703125,
+      "height": 43.796875,
+      "top": 359.84375,
+      "right": 191.890625,
+      "bottom": 403.640625,
+      "left": 31.1875,
+      "label": "Follow my little robot →",
+      "hit": true
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 220.15625,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 246.84375,
+        "bottom": 49.25,
+        "left": 220.15625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 258.84375,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 282,
+        "bottom": 49.25,
+        "left": 258.84375
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 294,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 320.140625,
+        "bottom": 49.25,
+        "left": 294
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 332.140625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 366.609375,
+        "bottom": 49.25,
+        "left": 332.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "01 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "mobileWork": {
+    "viewport": [
+      390,
+      844
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "top": 0,
+      "right": 390,
+      "bottom": 844,
+      "left": 0
+    },
+    "copy": {
+      "height": 280.96875,
+      "scrollHeight": 281,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 202.796875,
+      "overflow": "visible",
+      "bar": "none",
+      "x": 31.1875,
+      "y": 202.796875,
+      "right": 358.78125,
+      "bottom": 483.765625,
+      "left": 31.1875
+    },
+    "heading": {
+      "x": 31.1875,
+      "y": 231.296875,
+      "width": 327.59375,
+      "height": 64.71875,
+      "top": 231.296875,
+      "right": 358.78125,
+      "bottom": 296.015625,
+      "left": 31.1875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "39px",
+      "weight": "700"
+    },
+    "cta": null,
+    "bio": null,
+    "list": {
+      "height": 175.75,
+      "scrollHeight": 176,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 308.015625,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 31.1875,
+      "y": 308.015625,
+      "right": 358.78125,
+      "bottom": 483.765625,
+      "left": 31.1875,
+      "label": "Continue to About",
+      "metadataColor": "rgb(119, 119, 119)"
+    },
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 220.15625,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 246.84375,
+        "bottom": 49.25,
+        "left": 220.15625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 258.84375,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 282,
+        "bottom": 49.25,
+        "left": 258.84375
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 294,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 320.140625,
+        "bottom": 49.25,
+        "left": 294
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 332.140625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 366.609375,
+        "bottom": 49.25,
+        "left": 332.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "02 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "mobileAbout": {
+    "viewport": [
+      390,
+      844
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "top": 0,
+      "right": 390,
+      "bottom": 844,
+      "left": 0
+    },
+    "copy": {
+      "height": 287.078125,
+      "scrollHeight": 287,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 182.125,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 31.1875,
+      "y": 182.125,
+      "right": 358.78125,
+      "bottom": 469.203125,
+      "left": 31.1875
+    },
+    "heading": {
+      "x": 31.1875,
+      "y": 210.625,
+      "width": 128.3125,
+      "height": 64.71875,
+      "top": 210.625,
+      "right": 159.5,
+      "bottom": 275.34375,
+      "left": 31.1875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "39px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 31.1875,
+      "y": 442.8125,
+      "width": 120.0625,
+      "height": 26.390625,
+      "top": 442.8125,
+      "right": 151.25,
+      "bottom": 469.203125,
+      "left": 31.1875,
+      "label": "More about me ↓",
+      "hit": true
+    },
+    "bio": {
+      "height": 143.46875,
+      "scrollHeight": 198,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 287.34375,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 31.1875,
+      "y": 287.34375,
+      "right": 358.78125,
+      "bottom": 430.8125,
+      "left": 31.1875
+    },
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 220.15625,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 246.84375,
+        "bottom": 49.25,
+        "left": 220.15625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 258.84375,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 282,
+        "bottom": 49.25,
+        "left": 258.84375
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 294,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 320.140625,
+        "bottom": 49.25,
+        "left": 294
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 332.140625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 366.609375,
+        "bottom": 49.25,
+        "left": 332.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "03 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "mobileContact": {
+    "viewport": [
+      390,
+      844
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "top": 0,
+      "right": 390,
+      "bottom": 844,
+      "left": 0
+    },
+    "copy": {
+      "height": 224.3125,
+      "scrollHeight": 224,
+      "scrollWidth": 328,
+      "width": 327.59375,
+      "top": 182.125,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 31.1875,
+      "y": 182.125,
+      "right": 358.78125,
+      "bottom": 406.4375,
+      "left": 31.1875
+    },
+    "heading": {
+      "x": 31.1875,
+      "y": 210.625,
+      "width": 327.59375,
+      "height": 64.71875,
+      "top": 210.625,
+      "right": 358.78125,
+      "bottom": 275.34375,
+      "left": 31.1875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "39px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 247.53125,
+      "y": 320.84375,
+      "width": 111.25,
+      "height": 43.796875,
+      "top": 320.84375,
+      "right": 358.78125,
+      "bottom": 364.640625,
+      "left": 247.53125,
+      "label": "Get in touch ↗",
+      "hit": true
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 220.15625,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 246.84375,
+        "bottom": 49.25,
+        "left": 220.15625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 258.84375,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 282,
+        "bottom": 49.25,
+        "left": 258.84375
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 294,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 320.140625,
+        "bottom": 49.25,
+        "left": 294
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 332.140625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 366.609375,
+        "bottom": 49.25,
+        "left": 332.140625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "04 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": true,
+    "coffeeInViewport": true
+  },
+  "mobileProject": {
+    "title": {
+      "x": 23.390625,
+      "y": 466.5,
+      "width": 343.21875,
+      "height": 123.46875,
+      "top": 466.5,
+      "right": 366.609375,
+      "bottom": 589.96875,
+      "left": 23.390625
+    },
+    "summary": {
+      "x": 23.390625,
+      "y": 615.96875,
+      "width": 343.21875,
+      "height": 51.1875,
+      "top": 615.96875,
+      "right": 366.609375,
+      "bottom": 667.15625,
+      "left": 23.390625
+    },
+    "stack": {
+      "x": 23.390625,
+      "y": 885.40625,
+      "width": 343.21875,
+      "height": 187.5,
+      "top": 885.40625,
+      "right": 366.609375,
+      "bottom": 1072.90625,
+      "left": 23.390625
+    },
+    "replay": {
+      "x": 23.390625,
+      "y": 346.859375,
+      "width": 112.859375,
+      "height": 38.140625,
+      "top": 346.859375,
+      "right": 136.25,
+      "bottom": 385,
+      "left": 23.390625
+    },
+    "width": 390,
+    "pageWidth": 390,
+    "replayFocusAfterEnter": {
+      "element": "BODY",
+      "name": "Skip to contentMay.WorkAboutJourneyContactRésumé ↗{\"@co",
+      "label": null
+    },
+    "duringDeliveryScroll": {
+      "scroll": 400,
+      "pillPosition": "fixed",
+      "pillTop": 310.322265625,
+      "targetTop": 548.90625
+    },
+    "stackAfter": 9
+  },
+  "narrowAbout": {
+    "viewport": [
+      320,
+      568
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 568,
+      "top": 0,
+      "right": 320,
+      "bottom": 568,
+      "left": 0
+    },
+    "copy": {
+      "height": 177.578125,
+      "scrollHeight": 178,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 135.203125,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 25.59375,
+      "y": 135.203125,
+      "right": 294.390625,
+      "bottom": 312.78125,
+      "left": 25.59375
+    },
+    "heading": {
+      "x": 25.59375,
+      "y": 163.703125,
+      "width": 125.03125,
+      "height": 63.0625,
+      "top": 163.703125,
+      "right": 150.625,
+      "bottom": 226.765625,
+      "left": 25.59375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "38px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 25.59375,
+      "y": 286.390625,
+      "width": 120.0625,
+      "height": 26.390625,
+      "top": 286.390625,
+      "right": 145.65625,
+      "bottom": 312.78125,
+      "left": 25.59375,
+      "label": "More about me ↓",
+      "hit": true
+    },
+    "bio": {
+      "height": 35.625,
+      "scrollHeight": 252,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 238.765625,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 25.59375,
+      "y": 238.765625,
+      "right": 294.390625,
+      "bottom": 274.390625,
+      "left": 25.59375
+    },
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 154.359375,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 181.046875,
+        "bottom": 49.25,
+        "left": 154.359375
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 193.046875,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 216.203125,
+        "bottom": 49.25,
+        "left": 193.046875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 228.203125,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 254.34375,
+        "bottom": 49.25,
+        "left": 228.203125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 266.34375,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 300.8125,
+        "bottom": 49.25,
+        "left": 266.34375
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "03 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "narrowWork": {
+    "viewport": [
+      320,
+      568
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 568,
+      "top": 0,
+      "right": 320,
+      "bottom": 568,
+      "left": 0
+    },
+    "copy": {
+      "height": 177.578125,
+      "scrollHeight": 223,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 147.59375,
+      "overflow": "visible",
+      "bar": "none",
+      "x": 25.59375,
+      "y": 147.59375,
+      "right": 294.390625,
+      "bottom": 325.171875,
+      "left": 25.59375
+    },
+    "heading": {
+      "x": 25.59375,
+      "y": 176.09375,
+      "width": 268.796875,
+      "height": 63.0625,
+      "top": 176.09375,
+      "right": 294.390625,
+      "bottom": 239.15625,
+      "left": 25.59375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "38px",
+      "weight": "700"
+    },
+    "cta": null,
+    "bio": null,
+    "list": {
+      "height": 119.265625,
+      "scrollHeight": 219,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 251.15625,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 25.59375,
+      "y": 251.15625,
+      "right": 294.390625,
+      "bottom": 370.421875,
+      "left": 25.59375,
+      "label": "Scroll to more projects",
+      "metadataColor": "rgb(119, 119, 119)"
+    },
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 154.359375,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 181.046875,
+        "bottom": 49.25,
+        "left": 154.359375
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 193.046875,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 216.203125,
+        "bottom": 49.25,
+        "left": 193.046875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 228.203125,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 254.34375,
+        "bottom": 49.25,
+        "left": 228.203125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 266.34375,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 300.8125,
+        "bottom": 49.25,
+        "left": 266.34375
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "02 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "landscapeHome": {
+    "viewport": [
+      667,
+      375
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 667,
+      "height": 375,
+      "top": 0,
+      "right": 667,
+      "bottom": 375,
+      "left": 0
+    },
+    "copy": {
+      "height": 94.59375,
+      "scrollHeight": 237,
+      "scrollWidth": 560,
+      "width": 560.265625,
+      "top": 102.390625,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 53.359375,
+      "y": 102.390625,
+      "right": 613.625,
+      "bottom": 196.984375,
+      "left": 53.359375
+    },
+    "heading": {
+      "x": 53.359375,
+      "y": 130.890625,
+      "width": 560.265625,
+      "height": 99.59375,
+      "top": 130.890625,
+      "right": 613.625,
+      "bottom": 230.484375,
+      "left": 53.359375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "60px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 53.359375,
+      "y": 295.484375,
+      "width": 160.703125,
+      "height": 43.796875,
+      "top": 295.484375,
+      "right": 214.0625,
+      "bottom": 339.28125,
+      "left": 53.359375,
+      "label": "Follow my little robot →",
+      "hit": false
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 480.53125,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 507.21875,
+        "bottom": 49.25,
+        "left": 480.53125
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 519.21875,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 542.375,
+        "bottom": 49.25,
+        "left": 519.21875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 554.375,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 580.515625,
+        "bottom": 49.25,
+        "left": 554.375
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 592.515625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 626.984375,
+        "bottom": 49.25,
+        "left": 592.515625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "01 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "landscapeContact": {
+    "viewport": [
+      667,
+      375
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 667,
+      "height": 375,
+      "top": 0,
+      "right": 667,
+      "bottom": 375,
+      "left": 0
+    },
+    "copy": {
+      "height": 94.59375,
+      "scrollHeight": 259,
+      "scrollWidth": 560,
+      "width": 560.265625,
+      "top": 102.390625,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 53.359375,
+      "y": 102.390625,
+      "right": 613.625,
+      "bottom": 196.984375,
+      "left": 53.359375
+    },
+    "heading": {
+      "x": 53.359375,
+      "y": 130.890625,
+      "width": 560.265625,
+      "height": 99.59375,
+      "top": 130.890625,
+      "right": 613.625,
+      "bottom": 230.484375,
+      "left": 53.359375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "60px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 502.375,
+      "y": 275.984375,
+      "width": 111.25,
+      "height": 43.796875,
+      "top": 275.984375,
+      "right": 613.625,
+      "bottom": 319.78125,
+      "left": 502.375,
+      "label": "Get in touch ↗",
+      "hit": false
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 480.53125,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 507.21875,
+        "bottom": 49.25,
+        "left": 480.53125
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 519.21875,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 542.375,
+        "bottom": 49.25,
+        "left": 519.21875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 554.375,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 580.515625,
+        "bottom": 49.25,
+        "left": 554.375
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 592.515625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 626.984375,
+        "bottom": 49.25,
+        "left": 592.515625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "04 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": true,
+    "coffeeInViewport": true
+  },
+  "landscapeContactAfterTouch": {
+    "viewport": [
+      667,
+      375
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 667,
+      "height": 375,
+      "top": 0,
+      "right": 667,
+      "bottom": 375,
+      "left": 0
+    },
+    "copy": {
+      "height": 94.59375,
+      "scrollHeight": 259,
+      "scrollWidth": 560,
+      "width": 560.265625,
+      "top": 102.390625,
+      "overflow": "auto",
+      "bar": "auto",
+      "x": 53.359375,
+      "y": 102.390625,
+      "right": 613.625,
+      "bottom": 196.984375,
+      "left": 53.359375
+    },
+    "heading": {
+      "x": 53.359375,
+      "y": 130.890625,
+      "width": 560.265625,
+      "height": 99.59375,
+      "top": 130.890625,
+      "right": 613.625,
+      "bottom": 230.484375,
+      "left": 53.359375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "60px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 502.375,
+      "y": 275.984375,
+      "width": 111.25,
+      "height": 43.796875,
+      "top": 275.984375,
+      "right": 613.625,
+      "bottom": 319.78125,
+      "left": 502.375,
+      "label": "Get in touch ↗",
+      "hit": false
+    },
+    "bio": null,
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 480.53125,
+        "y": 14.75,
+        "width": 26.6875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 507.21875,
+        "bottom": 49.25,
+        "left": 480.53125
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 519.21875,
+        "y": 14.75,
+        "width": 23.15625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 542.375,
+        "bottom": 49.25,
+        "left": 519.21875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "10px",
+        "x": 554.375,
+        "y": 14.75,
+        "width": 26.140625,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 580.515625,
+        "bottom": 49.25,
+        "left": 554.375
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "10px",
+        "x": 592.515625,
+        "y": 14.75,
+        "width": 34.46875,
+        "height": 34.5,
+        "top": 14.75,
+        "right": 626.984375,
+        "bottom": 49.25,
+        "left": 592.515625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "04 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": true,
+    "coffeeInViewport": true
+  },
+  "tabletWork": {
+    "viewport": [
+      768,
+      768
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 768,
+      "top": 0,
+      "right": 768,
+      "bottom": 768,
+      "left": 0
+    },
+    "copy": {
+      "height": 440.90625,
+      "scrollHeight": 441,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 143.546875,
+      "overflow": "visible",
+      "bar": "none",
+      "x": 322.546875,
+      "y": 143.546875,
+      "right": 591.34375,
+      "bottom": 584.453125,
+      "left": 322.546875
+    },
+    "heading": {
+      "x": 322.546875,
+      "y": 178.046875,
+      "width": 268.796875,
+      "height": 96.25,
+      "top": 178.046875,
+      "right": 591.34375,
+      "bottom": 274.296875,
+      "left": 322.546875,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "58px",
+      "weight": "700"
+    },
+    "cta": null,
+    "bio": null,
+    "list": {
+      "height": 284.15625,
+      "scrollHeight": 299,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 300.296875,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 322.546875,
+      "y": 300.296875,
+      "right": 591.34375,
+      "bottom": 584.453125,
+      "left": 322.546875,
+      "label": "Scroll to more projects",
+      "metadataColor": "rgb(119, 119, 119)"
+    },
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 511.40625,
+        "y": 13.09375,
+        "width": 32.015625,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 543.421875,
+        "bottom": 50.890625,
+        "left": 511.40625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "12px",
+        "x": 569.421875,
+        "y": 13.09375,
+        "width": 27.78125,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 597.203125,
+        "bottom": 50.890625,
+        "left": 569.421875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 623.203125,
+        "y": 13.09375,
+        "width": 31.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 654.5625,
+        "bottom": 50.890625,
+        "left": 623.203125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 680.5625,
+        "y": 13.09375,
+        "width": 41.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 721.921875,
+        "bottom": 50.890625,
+        "left": 680.5625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "02 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "tabletAbout": {
+    "viewport": [
+      768,
+      768
+    ],
+    "stage": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 768,
+      "top": 0,
+      "right": 768,
+      "bottom": 768,
+      "left": 0
+    },
+    "copy": {
+      "height": 364.09375,
+      "scrollHeight": 364,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 181.953125,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 61.4375,
+      "y": 181.953125,
+      "right": 330.234375,
+      "bottom": 546.046875,
+      "left": 61.4375
+    },
+    "heading": {
+      "x": 61.4375,
+      "y": 216.453125,
+      "width": 190.8125,
+      "height": 96.25,
+      "top": 216.453125,
+      "right": 252.25,
+      "bottom": 312.703125,
+      "left": 61.4375,
+      "color": "rgb(24, 24, 24)",
+      "accent": "rgb(255, 92, 53)",
+      "font": "58px",
+      "weight": "700"
+    },
+    "cta": {
+      "x": 61.4375,
+      "y": 519.65625,
+      "width": 120.0625,
+      "height": 26.390625,
+      "top": 519.65625,
+      "right": 181.5,
+      "bottom": 546.046875,
+      "left": 61.4375,
+      "label": "More about me ↓",
+      "hit": true
+    },
+    "bio": {
+      "height": 168.953125,
+      "scrollHeight": 456,
+      "scrollWidth": 269,
+      "width": 268.796875,
+      "top": 338.703125,
+      "overflow": "auto",
+      "bar": "none",
+      "x": 61.4375,
+      "y": 338.703125,
+      "right": 330.234375,
+      "bottom": 507.65625,
+      "left": 61.4375
+    },
+    "list": null,
+    "nav": [
+      {
+        "label": "Home",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 511.40625,
+        "y": 13.09375,
+        "width": 32.015625,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 543.421875,
+        "bottom": 50.890625,
+        "left": 511.40625
+      },
+      {
+        "label": "Work",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 569.421875,
+        "y": 13.09375,
+        "width": 27.78125,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 597.203125,
+        "bottom": 50.890625,
+        "left": 569.421875
+      },
+      {
+        "label": "About",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(24, 24, 24)",
+        "font": "12px",
+        "x": 623.203125,
+        "y": 13.09375,
+        "width": 31.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 654.5625,
+        "bottom": 50.890625,
+        "left": 623.203125
+      },
+      {
+        "label": "Contact",
+        "current": null,
+        "pressed": null,
+        "color": "rgb(136, 136, 136)",
+        "font": "12px",
+        "x": 680.5625,
+        "y": 13.09375,
+        "width": 41.359375,
+        "height": 37.796875,
+        "top": 13.09375,
+        "right": 721.921875,
+        "bottom": 50.890625,
+        "left": 680.5625
+      }
+    ],
+    "background": "rgb(245, 243, 234)",
+    "active": true,
+    "footer": "03 / 04 · SCROLL TO NEXT CIRCLE →",
+    "nextDisabled": false,
+    "coffeeInViewport": true
+  },
+  "reduced": {
+    "reduced": true,
+    "pose": "visible",
+    "animation": "none",
+    "contactHit": "Get in touch ↗"
+  },
+  "noScript": {
+    "captured": true
+  },
+  "frames": {
+    "frames": 83,
+    "medianMs": 16.699999999999932,
+    "p95Ms": 33.299999999999955,
+    "maxMs": 33.40000000000009,
+    "longTasks": []
+  },
+  "performance": {
+    "LayoutCount": 86,
+    "RecalcStyleCount": 161,
+    "LayoutDuration": 0.040262000000000006,
+    "ScriptDuration": 0.080496
+  }
+}
